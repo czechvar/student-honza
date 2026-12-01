@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="cs">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#2563eb">
-  <meta name="description" content="Honzův studijní prostor — Interaktivní výpisky, kartičky, kvízy a přehled výsledků.">
+  <meta name="description"
+    content="Honzův studijní prostor — Interaktivní výpisky, kartičky, kvízy a přehled výsledků.">
   <!-- iOS / Android PWA Home Screen Support -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -26,6 +28,7 @@
     }
   </script>
 </head>
+
 <body>
   <a href="#main-heading" class="skip-link visually-hidden" data-i18n="skipToMain">Skip to main content</a>
 
@@ -36,14 +39,21 @@
     <div class="header-inner">
       <div class="brand-group" id="brand-group" tabindex="0" aria-label="Honzův studijní prostor">
         <svg class="brand-logo" aria-hidden="true" viewBox="0 0 48 48" width="40" height="40">
-          <rect width="48" height="48" rx="12" fill="currentColor" opacity="0.15"/>
-          <path d="M10 15c0-2 1.5-3.5 3.5-3.5h8c2 0 3 1 3 2.5v19c0-1-1-1.5-3-1.5h-8c-2 0-3.5-1.5-3.5-3.5V15z" fill="currentColor"/>
-          <path d="M38 15c0-2-1.5-3.5-3.5-3.5h-8c-2 0-3 1-3 2.5v19c0-1 1-1.5 3-1.5h8c2 0 3.5-1.5 3.5-3.5V15z" fill="currentColor" opacity="0.75"/>
-          <polygon points="24,31 25.8,34.6 29.8,35.2 26.9,38 27.6,42 24,40.1 20.4,42 21.1,38 18.2,35.2 22.2,34.6" fill="#f59e0b"/>
+          <rect width="48" height="48" rx="12" fill="currentColor" opacity="0.15" />
+          <path d="M10 15c0-2 1.5-3.5 3.5-3.5h8c2 0 3 1 3 2.5v19c0-1-1-1.5-3-1.5h-8c-2 0-3.5-1.5-3.5-3.5V15z"
+            fill="currentColor" />
+          <path d="M38 15c0-2-1.5-3.5-3.5-3.5h-8c-2 0-3 1-3 2.5v19c0-1 1-1.5 3-1.5h8c2 0 3.5-1.5 3.5-3.5V15z"
+            fill="currentColor" opacity="0.75" />
+          <polygon points="24,31 25.8,34.6 29.8,35.2 26.9,38 27.6,42 24,40.1 20.4,42 21.1,38 18.2,35.2 22.2,34.6"
+            fill="#f59e0b" />
         </svg>
         <span class="brand-text-slot" aria-hidden="true">
           <span class="brand-title">
-            <span class="brand-word"><span class="brand-initial">H</span><span class="brand-expand" id="brand-exp-1">onzův&nbsp;</span></span><span class="brand-word"><span class="brand-initial">S</span><span class="brand-expand" id="brand-exp-2">tudijní&nbsp;</span></span><span class="brand-word"><span class="brand-initial">P</span><span class="brand-expand" id="brand-exp-3">rostor</span></span>
+            <span class="brand-word"><span class="brand-initial">H</span><span class="brand-expand"
+                id="brand-exp-1">onzův&nbsp;</span></span><span class="brand-word"><span
+                class="brand-initial">S</span><span class="brand-expand"
+                id="brand-exp-2">tudijní&nbsp;</span></span><span class="brand-word"><span
+                class="brand-initial">P</span><span class="brand-expand" id="brand-exp-3">rostor</span></span>
           </span>
         </span>
       </div>
@@ -52,20 +62,29 @@
         <ul role="list" class="nav-list">
           <li>
             <button type="button" class="nav-btn is-active" data-nav="topics" aria-current="page">
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18">
+                <path fill="currentColor"
+                  d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z" />
+              </svg>
               <span data-i18n="navTopics">Study &amp; Quizzes</span>
             </button>
           </li>
           <li>
             <button type="button" class="nav-btn" data-nav="scores">
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18">
+                <path fill="currentColor"
+                  d="M19 5h-2V3H7v2H5c-1.1 0-2 .9-2 2v1c0 2.55 1.92 4.63 4.39 4.94.63 1.5 1.98 2.63 3.61 2.96V19H7v2h10v-2h-4v-3.1c1.63-.33 2.98-1.46 3.61-2.96C19.08 12.63 21 10.55 21 8V7c0-1.1-.9-2-2-2zM5 8V7h2v3.82C5.84 10.4 5 9.3 5 8zm14 0c0 1.3-.84 2.4-2 2.82V7h2v1z" />
+              </svg>
               <span data-i18n="navScores">Scores &amp; Review</span>
               <span class="badge-pill" id="attempts-count-badge">0</span>
             </button>
           </li>
           <li id="nav-studio-li" hidden>
             <button type="button" class="nav-btn" data-nav="studio">
-              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a.996.996 0 0 0 0-1.41l-2.34-2.34a.996.996 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18">
+                <path fill="currentColor"
+                  d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a.996.996 0 0 0 0-1.41l-2.34-2.34a.996.996 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z" />
+              </svg>
               <span data-i18n="navStudio">Parent Studio</span>
             </button>
           </li>
@@ -85,12 +104,20 @@
           <button type="button" class="lang-btn" data-lang-switch="cs" aria-pressed="true">CZ</button>
           <button type="button" class="lang-btn" data-lang-switch="en" aria-pressed="false">EN</button>
         </div>
-        <button type="button" class="icon-action-btn" id="open-install-btn" data-i18n-aria="installAppAria" aria-label="Install on Android or iPhone">
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14zm-1-6h-3V8h-2v5H8l4 4 4-4z"/></svg>
+        <button type="button" class="icon-action-btn" id="open-install-btn" data-i18n-aria="installAppAria"
+          aria-label="Install on Android or iPhone">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+            <path fill="currentColor"
+              d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14zm-1-6h-3V8h-2v5H8l4 4 4-4z" />
+          </svg>
           <span class="btn-label-desktop" data-i18n="installAppShort">Get App</span>
         </button>
-        <button type="button" class="icon-action-btn" id="open-firebase-btn" hidden data-i18n-aria="cloudSettingsAria" aria-label="Firebase Cloud Settings">
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z"/></svg>
+        <button type="button" class="icon-action-btn" id="open-firebase-btn" hidden data-i18n-aria="cloudSettingsAria"
+          aria-label="Firebase Cloud Settings">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
+            <path fill="currentColor"
+              d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.994 5.994 0 0 0 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96z" />
+          </svg>
           <span class="btn-label-desktop" data-i18n="cloudBtn">Firebase</span>
         </button>
       </div>
@@ -101,7 +128,8 @@
     <div class="hero-banner" id="hero-banner" hidden>
       <div class="hero-text">
         <h1 id="main-heading" tabindex="-1" data-i18n="heroHeading">Welcome back, Honza! Ready to level up?</h1>
-        <p id="hero-subtext" data-i18n="heroSub">Pick a topic to study notes and flashcards, then take the quiz and beat your high score.</p>
+        <p id="hero-subtext" data-i18n="heroSub">Pick a topic to study notes and flashcards, then take the quiz and beat
+          your high score.</p>
       </div>
       <div class="stats-strip" id="quick-stats-strip">
         <div class="stat-chip stat-chip-grade">
@@ -129,22 +157,17 @@
         <h2 data-i18n="availableTopicsHeading">Study Topics &amp; Quizzes</h2>
         <search class="topic-search-box">
           <form id="topic-filter-form" action="#view-topics" method="GET">
-            <label for="topic-search-input" class="visually-hidden" data-i18n="searchTopicsLabel">Filter topics by title or subject</label>
-            <input
-              type="search"
-              id="topic-search-input"
-              name="q"
-              autocorrect="off"
-              autocapitalize="off"
-              spellcheck="false"
-              placeholder="Filter topics (e.g. Fyzika, Český jazyk)..."
-              data-i18n-placeholder="searchTopicsPlaceholder"
-            >
+            <label for="topic-search-input" class="visually-hidden" data-i18n="searchTopicsLabel">Filter topics by title
+              or subject</label>
+            <input type="search" id="topic-search-input" name="q" autocorrect="off" autocapitalize="off"
+              spellcheck="false" placeholder="Filter topics (e.g. Fyzika, Český jazyk)..."
+              data-i18n-placeholder="searchTopicsPlaceholder">
           </form>
         </search>
       </div>
 
-      <div id="exam-time-filter-bar" class="exam-time-filter-bar" role="group" data-i18n-aria="examTimeFilterAria" aria-label="Filtrovat podle termínu písemky">
+      <div id="exam-time-filter-bar" class="exam-time-filter-bar" role="group" data-i18n-aria="examTimeFilterAria"
+        aria-label="Filtrovat podle termínu písemky">
         <button type="button" class="time-filter-btn" data-time-filter="upcoming" aria-pressed="true">
           <span data-i18n="timeFilterUpcoming">📅 Nadcházející</span>
           <span class="time-filter-count" id="time-count-upcoming">0</span>
@@ -177,11 +200,15 @@
           </div>
           <div class="view-mode-switch" role="group" data-i18n-aria="viewModeAria" aria-label="Zobrazení témat">
             <button type="button" class="view-mode-btn" data-topics-view="grid" aria-pressed="true">
-              <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><path fill="currentColor" d="M3 3h6v6H3V3zm8 0h6v6h-6V3zM3 11h6v6H3v-6zm8 0h6v6h-6v-6z"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16">
+                <path fill="currentColor" d="M3 3h6v6H3V3zm8 0h6v6h-6V3zM3 11h6v6H3v-6zm8 0h6v6h-6v-6z" />
+              </svg>
               <span data-i18n="viewGrid">Karty</span>
             </button>
             <button type="button" class="view-mode-btn" data-topics-view="table" aria-pressed="false">
-              <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16"><path fill="currentColor" d="M3 4h14v2.5H3V4zm0 4.75h14v2.5H3v-2.5zm0 4.75h14V16H3v-2.5z"/></svg>
+              <svg aria-hidden="true" viewBox="0 0 20 20" width="16" height="16">
+                <path fill="currentColor" d="M3 4h14v2.5H3V4zm0 4.75h14v2.5H3v-2.5zm0 4.75h14V16H3v-2.5z" />
+              </svg>
               <span data-i18n="viewTable">Tabulka</span>
             </button>
           </div>
@@ -194,13 +221,17 @@
 
       <div id="topics-empty-state" class="empty-state-card" hidden>
         <h3 id="topics-empty-title" data-i18n="noUpcomingTopicsTitle">Žádné nadcházející písemky!</h3>
-        <p id="topics-empty-sub" data-i18n="noUpcomingTopicsSub">Můžeš si zopakovat proběhlé testy nebo zobrazit všechna témata.</p>
-        <button type="button" class="primary-btn" id="topics-empty-show-all-btn" data-i18n="showAllTopicsBtn">Zobrazit všechny písemky</button>
+        <p id="topics-empty-sub" data-i18n="noUpcomingTopicsSub">Můžeš si zopakovat proběhlé testy nebo zobrazit všechna
+          témata.</p>
+        <button type="button" class="primary-btn" id="topics-empty-show-all-btn" data-i18n="showAllTopicsBtn">Zobrazit
+          všechny písemky</button>
       </div>
 
-      <div id="topics-table-region" class="topics-table-wrapper" tabindex="0" role="region" aria-labelledby="topics-table-caption" hidden>
+      <div id="topics-table-region" class="topics-table-wrapper" tabindex="0" role="region"
+        aria-labelledby="topics-table-caption" hidden>
         <table id="topics-table" class="topics-table">
-          <caption id="topics-table-caption" class="visually-hidden" data-i18n="topicsTableCaption">Přehled studijních témat a kvízů</caption>
+          <caption id="topics-table-caption" class="visually-hidden" data-i18n="topicsTableCaption">Přehled studijních
+            témat a kvízů</caption>
           <thead>
             <tr>
               <th scope="col" data-sort-col="subject" data-type="string">
@@ -260,7 +291,8 @@
 
         <div id="study-topic-detail-image-box" class="study-detail-image-box" hidden>
           <details class="study-detail-image-details" open>
-            <summary class="study-detail-image-summary" data-i18n="studyDetailImageHeading">🖼️ Zadání písemky / Fotky k tématu</summary>
+            <summary class="study-detail-image-summary" data-i18n="studyDetailImageHeading">🖼️ Zadání písemky / Fotky k
+              tématu</summary>
             <div id="study-topic-detail-images-mount" class="study-detail-images-mount"></div>
           </details>
         </div>
@@ -282,8 +314,10 @@
                 <p class="flashcard-text" id="flashcard-content">Front of card</p>
               </button>
               <div class="flashcard-controls">
-                <button type="button" class="secondary-btn" id="flashcard-prev-btn" data-i18n="prevCard">Previous</button>
-                <button type="button" class="secondary-btn" id="flashcard-flip-action-btn" data-i18n="flipCard">Flip Card</button>
+                <button type="button" class="secondary-btn" id="flashcard-prev-btn"
+                  data-i18n="prevCard">Previous</button>
+                <button type="button" class="secondary-btn" id="flashcard-flip-action-btn" data-i18n="flipCard">Flip
+                  Card</button>
                 <button type="button" class="primary-btn" id="flashcard-next-btn" data-i18n="nextCard">Next</button>
               </div>
             </div>
@@ -300,7 +334,8 @@
         </button>
         <div class="quiz-progress-wrapper">
           <label for="quiz-progress-bar" id="quiz-progress-label" class="progress-text">Question 1 of 5</label>
-          <progress id="quiz-progress-bar" class="quiz-progress-bar" value="1" max="5" style="--brand-hue: 220;"></progress>
+          <progress id="quiz-progress-bar" class="quiz-progress-bar" value="1" max="5"
+            style="--brand-hue: 220;"></progress>
         </div>
         <span class="timer-pill" id="quiz-timer-display">00:00</span>
       </div>
@@ -323,7 +358,8 @@
             <button type="submit" class="primary-btn lg-btn" id="quiz-submit-answer-btn" data-i18n="checkAnswerBtn">
               Check Answer
             </button>
-            <button type="button" class="primary-btn lg-btn" id="quiz-next-question-btn" hidden data-i18n="nextQuestionBtn">
+            <button type="button" class="primary-btn lg-btn" id="quiz-next-question-btn" hidden
+              data-i18n="nextQuestionBtn">
               Next Question →
             </button>
           </div>
@@ -337,9 +373,11 @@
         <div class="toolbar-row">
           <div>
             <h2 data-i18n="schoolGradesHeading">🏅 Známky z písemek ve škole (Bakaláři)</h2>
-            <p class="muted-text" data-i18n="schoolGradesSub">Skutečné výsledky písemek ze školy a porovnání s tréninkem v aplikaci. Jako rodič můžete kdykoli stisknout Ctrl+V / Cmd+V a vložit screenshot hodnocení.</p>
+            <p class="muted-text" data-i18n="schoolGradesSub">Skutečné výsledky písemek ze školy a porovnání s tréninkem
+              v aplikaci. Jako rodič můžete kdykoli stisknout Ctrl+V / Cmd+V a vložit screenshot hodnocení.</p>
           </div>
-          <button type="button" class="primary-btn" id="open-grade-modal-from-scores-btn" hidden data-i18n="addSchoolGradeBtn">
+          <button type="button" class="primary-btn" id="open-grade-modal-from-scores-btn" hidden
+            data-i18n="addSchoolGradeBtn">
             🏅 Zapsat známku / Vložit screenshot (Ctrl+V)
           </button>
         </div>
@@ -349,7 +387,8 @@
       <div class="toolbar-row">
         <div>
           <h2 data-i18n="scoresHistoryHeading">Honza's Test Scores &amp; Review History</h2>
-          <p class="muted-text" data-i18n="scoresHistorySub">Click any completed test to inspect every question, compare answers, and practice mistakes.</p>
+          <p class="muted-text" data-i18n="scoresHistorySub">Click any completed test to inspect every question, compare
+            answers, and practice mistakes.</p>
         </div>
         <div class="filter-group">
           <label for="scores-topic-filter" data-i18n="filterByTopicLabel">Filter by topic:</label>
@@ -361,7 +400,8 @@
 
       <div id="scores-empty-state" class="empty-state-card" hidden>
         <h3 data-i18n="noScoresYetTitle">No completed quizzes yet!</h3>
-        <p data-i18n="noScoresYetSub">Once Honza finishes a quiz, his score, time, and full answer review will appear right here.</p>
+        <p data-i18n="noScoresYetSub">Once Honza finishes a quiz, his score, time, and full answer review will appear
+          right here.</p>
       </div>
 
       <div class="table-scroll-container" id="scores-table-wrapper">
@@ -386,7 +426,8 @@
       <div class="toolbar-row">
         <div>
           <h2 data-i18n="parentStudioHeading">Parent Studio — Create &amp; Import Quizzes</h2>
-          <p class="muted-text" data-i18n="parentStudioSub">Create quizzes manually, or upload photos of Honza's textbook pages in Gemini chat to generate ready-to-import study packs.</p>
+          <p class="muted-text" data-i18n="parentStudioSub">Create quizzes manually, or upload photos of Honza's
+            textbook pages in Gemini chat to generate ready-to-import study packs.</p>
         </div>
         <div class="button-row">
           <button type="button" class="primary-btn" id="create-new-topic-btn">
@@ -405,14 +446,18 @@
         <article class="studio-info-card">
           <h3 data-i18n="bookPhotoWorkflowTitle">📸 How to turn Textbook Photos into Quizzes</h3>
           <ol class="workflow-steps">
-            <li data-i18n="workflowStep1">Take a photo of 1–4 pages from Honza's textbook, workbook, or school notebook.</li>
-            <li data-i18n="workflowStep2">Drop the photo right here into our Gemini / Antigravity chat and say: "Make a quiz for Honza from this page".</li>
-            <li data-i18n="workflowStep3">I will automatically add the study notes, flashcards, and mixed quiz questions directly into your app (or give you a JSON block to paste via "Import Quiz JSON").</li>
+            <li data-i18n="workflowStep1">Take a photo of 1–4 pages from Honza's textbook, workbook, or school notebook.
+            </li>
+            <li data-i18n="workflowStep2">Drop the photo right here into our Gemini / Antigravity chat and say: "Make a
+              quiz for Honza from this page".</li>
+            <li data-i18n="workflowStep3">I will automatically add the study notes, flashcards, and mixed quiz questions
+              directly into your app (or give you a JSON block to paste via "Import Quiz JSON").</li>
           </ol>
           <details class="prompt-helper-details">
             <summary data-i18n="copyAiPromptSummary">Copy AI Prompt for external Gemini / ChatGPT chats</summary>
             <div class="details-body">
-              <p class="muted-text" data-i18n="copyAiPromptDesc">If you ever use Gemini on your phone with a book photo, copy this prompt so it outputs the exact JSON format for Honza's Study Space:</p>
+              <p class="muted-text" data-i18n="copyAiPromptDesc">If you ever use Gemini on your phone with a book photo,
+                copy this prompt so it outputs the exact JSON format for Honza's Study Space:</p>
               <pre tabindex="0"><code id="ai-prompt-template">Create a JSON study topic for an 11-year-old student from the attached textbook photo(s). Return ONLY valid JSON matching this schema:
 {
   "id": "unique-kebab-id",
@@ -449,7 +494,8 @@
     }
   ]
 }</code></pre>
-              <button type="button" class="secondary-btn sm-btn" id="copy-prompt-btn" data-i18n="copyPromptBtn">Copy Prompt</button>
+              <button type="button" class="secondary-btn sm-btn" id="copy-prompt-btn" data-i18n="copyPromptBtn">Copy
+                Prompt</button>
             </div>
           </details>
         </article>
@@ -465,8 +511,10 @@
   <footer class="site-footer" id="site-footer">
     <p data-i18n="footerText">Honzův studijní prostor • Web, Android a iPhone</p>
     <div class="footer-right-actions">
-      <span class="brand-subtitle" id="sync-status-badge" data-i18n="syncLocal">Offline režim (Uloženo v zařízení)</span>
-      <button type="button" class="secondary-btn sm-btn footer-reload-btn" id="footer-reload-btn" data-i18n="reloadAppBtn">
+      <span class="brand-subtitle" id="sync-status-badge" data-i18n="syncLocal">Offline režim (Uloženo v
+        zařízení)</span>
+      <button type="button" class="secondary-btn sm-btn footer-reload-btn" id="footer-reload-btn"
+        data-i18n="reloadAppBtn">
         🔄 Načíst novinky
       </button>
     </div>
@@ -520,8 +568,10 @@
         <div class="editor-photo-upload-card">
           <div class="editor-photo-header">
             <div>
-              <h3 class="editor-photo-title" data-i18n="photoUploadBoxTitle">📸 Nahrát fotky učebnice, zápisků nebo zadání písemky</h3>
-              <p class="hint" data-i18n="photoUploadBoxSub">Nahrajte fotku stránky z učebnice, sešitu nebo screenshot z Bakalářů. Fotka se přiloží k tématu a AI z ní může rovnou vytvořit výpisky, kartičky i kvíz!</p>
+              <h3 class="editor-photo-title" data-i18n="photoUploadBoxTitle">📸 Nahrát fotky učebnice, zápisků nebo
+                zadání písemky</h3>
+              <p class="hint" data-i18n="photoUploadBoxSub">Nahrajte fotku stránky z učebnice, sešitu nebo screenshot z
+                Bakalářů. Fotka se přiloží k tématu a AI z ní může rovnou vytvořit výpisky, kartičky i kvíz!</p>
             </div>
             <div class="button-row">
               <button type="button" class="primary-btn sm-btn" id="editor-paste-clipboard-btn">
@@ -531,13 +581,7 @@
                 📷 <span data-i18n="selectPhotosBtn">Vybrat fotky...</span>
               </label>
             </div>
-            <input
-              type="file"
-              id="editor-photo-input"
-              accept="image/*"
-              multiple
-              class="visually-hidden"
-            >
+            <input type="file" id="editor-photo-input" accept="image/*" multiple class="visually-hidden">
           </div>
 
           <div id="editor-photo-preview-list" class="editor-photo-preview-list" hidden></div>
@@ -557,16 +601,14 @@
           <p id="editor-ai-status" class="editor-ai-status" hidden aria-live="polite"></p>
 
           <details class="gemini-key-details" id="editor-gemini-key-details">
-            <summary data-i18n="geminiKeySummary">🔑 Nastavení Gemini AI klíče (pokud není aktivní Firebase AI)</summary>
+            <summary data-i18n="geminiKeySummary">🔑 Nastavení Gemini AI klíče (pokud není aktivní Firebase AI)
+            </summary>
             <div class="gemini-key-row">
-              <input
-                type="password"
-                id="editor-gemini-api-key"
-                placeholder="AIzaSy... (volitelný Gemini API klíč z Google AI Studia)"
-                autocomplete="off"
-                spellcheck="false"
-              >
-              <button type="button" class="secondary-btn sm-btn" id="save-gemini-key-btn" data-i18n="saveGeminiKeyBtn">Uložit klíč</button>
+              <input type="password" id="editor-gemini-api-key"
+                placeholder="AIzaSy... (volitelný Gemini API klíč z Google AI Studia)" autocomplete="off"
+                spellcheck="false">
+              <button type="button" class="secondary-btn sm-btn" id="save-gemini-key-btn"
+                data-i18n="saveGeminiKeyBtn">Uložit klíč</button>
             </div>
           </details>
         </div>
@@ -574,17 +616,10 @@
         <div class="form-grid-2">
           <div class="field">
             <label for="edit-topic-title" data-i18n="topicTitleLabel">Topic Title (Required)</label>
-            <span id="edit-title-hint" class="hint" data-i18n="topicTitleHint">E.g., Fractions &amp; Decimals or Starověké Řecko</span>
-            <input
-              type="text"
-              id="edit-topic-title"
-              name="title"
-              required
-              minlength="2"
-              maxlength="180"
-              aria-describedby="edit-title-hint"
-              aria-errormessage="edit-title-error"
-            >
+            <span id="edit-title-hint" class="hint" data-i18n="topicTitleHint">E.g., Fractions &amp; Decimals or
+              Starověké Řecko</span>
+            <input type="text" id="edit-topic-title" name="title" required minlength="2" maxlength="180"
+              aria-describedby="edit-title-hint" aria-errormessage="edit-title-error">
             <div id="edit-title-error" class="error-msg" data-i18n="topicTitleError">
               <span aria-hidden="true">❌</span> Please enter a topic title (at least 2 characters).
             </div>
@@ -592,26 +627,14 @@
 
           <div class="field">
             <label for="edit-topic-subject-select" data-i18n="topicSubjectLabel">Subject (Required)</label>
-            <span id="edit-subject-hint" class="hint" data-i18n="topicSubjectHint">Vyberte předmět ze seznamu nebo vytvořte nový</span>
-            <select
-              id="edit-topic-subject-select"
-              name="subjectSelect"
-              required
-              aria-describedby="edit-subject-hint"
-            ></select>
-            <input
-              type="text"
-              id="edit-topic-subject"
-              name="subject"
-              minlength="2"
-              maxlength="80"
+            <span id="edit-subject-hint" class="hint" data-i18n="topicSubjectHint">Vyberte předmět ze seznamu nebo
+              vytvořte nový</span>
+            <select id="edit-topic-subject-select" name="subjectSelect" required
+              aria-describedby="edit-subject-hint"></select>
+            <input type="text" id="edit-topic-subject" name="subject" minlength="2" maxlength="80"
               placeholder="Napište název nového předmětu (např. Dějepis)..."
-              data-i18n-placeholder="newSubjectPlaceholder"
-              aria-describedby="edit-subject-hint"
-              aria-errormessage="edit-subject-error"
-              class="subject-custom-input"
-              hidden
-            >
+              data-i18n-placeholder="newSubjectPlaceholder" aria-describedby="edit-subject-hint"
+              aria-errormessage="edit-subject-error" class="subject-custom-input" hidden>
             <div id="edit-subject-error" class="error-msg" data-i18n="topicSubjectError">
               <span aria-hidden="true">❌</span> Please enter a school subject.
             </div>
@@ -621,14 +644,10 @@
         <div class="form-grid-2">
           <div class="field">
             <label for="edit-topic-desc" data-i18n="topicDescLabel">Short Description</label>
-            <span id="edit-desc-hint" class="hint" data-i18n="topicDescHint">What will Honza practice in this topic?</span>
-            <input
-              type="text"
-              id="edit-topic-desc"
-              name="description"
-              maxlength="500"
-              aria-describedby="edit-desc-hint"
-            >
+            <span id="edit-desc-hint" class="hint" data-i18n="topicDescHint">What will Honza practice in this
+              topic?</span>
+            <input type="text" id="edit-topic-desc" name="description" maxlength="500"
+              aria-describedby="edit-desc-hint">
           </div>
 
           <fieldset class="radio-fieldset">
@@ -652,24 +671,17 @@
 
         <div class="field">
           <label for="edit-study-notes" data-i18n="studyNotesInputLabel">Study Notes (One bullet point per line)</label>
-          <span id="edit-notes-hint" class="hint" data-i18n="studyNotesInputHint">Honza can read these summary facts before starting the quiz.</span>
-          <textarea
-            id="edit-study-notes"
-            name="studyNotes"
-            rows="4"
-            aria-describedby="edit-notes-hint"
-          ></textarea>
+          <span id="edit-notes-hint" class="hint" data-i18n="studyNotesInputHint">Honza can read these summary facts
+            before starting the quiz.</span>
+          <textarea id="edit-study-notes" name="studyNotes" rows="4" aria-describedby="edit-notes-hint"></textarea>
         </div>
 
         <div class="field">
-          <label for="edit-flashcards" data-i18n="flashcardsInputLabel">Flashcards (One per line in format: Question | Answer)</label>
-          <span id="edit-flashcards-hint" class="hint" data-i18n="flashcardsInputHint">Example: What is the capital of Italy? | Rome</span>
-          <textarea
-            id="edit-flashcards"
-            name="flashcards"
-            rows="3"
-            aria-describedby="edit-flashcards-hint"
-          ></textarea>
+          <label for="edit-flashcards" data-i18n="flashcardsInputLabel">Flashcards (One per line in format: Question |
+            Answer)</label>
+          <span id="edit-flashcards-hint" class="hint" data-i18n="flashcardsInputHint">Example: What is the capital of
+            Italy? | Rome</span>
+          <textarea id="edit-flashcards" name="flashcards" rows="3" aria-describedby="edit-flashcards-hint"></textarea>
         </div>
 
         <hr class="section-divider">
@@ -687,7 +699,8 @@
 
         <footer class="dialog-footer">
           <button type="button" class="secondary-btn" id="cancel-editor-btn" data-i18n="cancelBtn">Cancel</button>
-          <button type="submit" class="primary-btn" id="save-topic-btn" data-i18n="saveTopicBtn">Save Topic &amp; Quiz</button>
+          <button type="submit" class="primary-btn" id="save-topic-btn" data-i18n="saveTopicBtn">Save Topic &amp;
+            Quiz</button>
         </footer>
       </form>
     </div>
@@ -706,18 +719,11 @@
       <form id="import-json-form" action="#view-studio" method="POST" novalidate>
         <div class="field">
           <label for="import-json-textarea" data-i18n="importJsonLabel">Paste Topic JSON</label>
-          <span id="import-json-hint" class="hint" data-i18n="importJsonHint">Paste a single topic object or an array of topics generated from textbook photos.</span>
-          <textarea
-            id="import-json-textarea"
-            name="jsonPayload"
-            rows="10"
-            required
-            autocorrect="off"
-            autocapitalize="off"
-            spellcheck="false"
-            aria-describedby="import-json-hint"
-            aria-errormessage="import-json-error"
-          ></textarea>
+          <span id="import-json-hint" class="hint" data-i18n="importJsonHint">Paste a single topic object or an array of
+            topics generated from textbook photos.</span>
+          <textarea id="import-json-textarea" name="jsonPayload" rows="10" required autocorrect="off"
+            autocapitalize="off" spellcheck="false" aria-describedby="import-json-hint"
+            aria-errormessage="import-json-error"></textarea>
           <div id="import-json-error" class="error-msg">
             <span aria-hidden="true">❌</span> <span id="import-json-error-text">Please paste valid JSON.</span>
           </div>
@@ -741,22 +747,18 @@
       </header>
 
       <p class="muted-text" id="firebase-status-detail" data-i18n="firebaseModalDesc">
-        Connect your Firebase project so Honza's quizzes and test scores sync automatically across your Android, iPhone, and computer.
+        Connect your Firebase project so Honza's quizzes and test scores sync automatically across your Android, iPhone,
+        and computer.
       </p>
 
       <form id="firebase-config-form" action="#view-topics" method="POST" novalidate>
         <div class="field">
-          <label for="firebase-config-input" data-i18n="firebaseConfigLabel">Firebase Web Config JSON (or JS snippet)</label>
-          <span id="firebase-config-hint" class="hint" data-i18n="firebaseConfigHint">Paste your firebaseConfig object (with apiKey, projectId, appId) or configure via Firebase CLI.</span>
-          <textarea
-            id="firebase-config-input"
-            name="firebaseConfigJson"
-            rows="7"
-            autocorrect="off"
-            autocapitalize="off"
-            spellcheck="false"
-            aria-describedby="firebase-config-hint"
-          ></textarea>
+          <label for="firebase-config-input" data-i18n="firebaseConfigLabel">Firebase Web Config JSON (or JS
+            snippet)</label>
+          <span id="firebase-config-hint" class="hint" data-i18n="firebaseConfigHint">Paste your firebaseConfig object
+            (with apiKey, projectId, appId) or configure via Firebase CLI.</span>
+          <textarea id="firebase-config-input" name="firebaseConfigJson" rows="7" autocorrect="off" autocapitalize="off"
+            spellcheck="false" aria-describedby="firebase-config-hint"></textarea>
         </div>
 
         <div id="firebase-form-feedback" class="quiz-feedback-box" hidden></div>
@@ -785,14 +787,16 @@
         <div id="native-install-banner" class="install-box" hidden>
           <h3 data-i18n="instantInstallHeading">📲 Instant Install Available</h3>
           <p data-i18n="instantInstallDesc">Install Honza's Study Space directly on this device with one tap:</p>
-          <button type="button" class="primary-btn" id="trigger-native-install-btn" data-i18n="installNowAction">Install App Now</button>
+          <button type="button" class="primary-btn" id="trigger-native-install-btn" data-i18n="installNowAction">Install
+            App Now</button>
         </div>
 
         <div class="install-box">
           <h3>🤖 Android (Chrome)</h3>
           <ol>
             <li data-i18n="androidStep1">Open this page in Chrome on your Android phone or tablet.</li>
-            <li data-i18n="androidStep2">Tap the ⋮ menu (top-right) and choose "Add to Home screen" or "Install app".</li>
+            <li data-i18n="androidStep2">Tap the ⋮ menu (top-right) and choose "Add to Home screen" or "Install app".
+            </li>
             <li data-i18n="androidStep3">It launches full-screen just like a native app!</li>
           </ol>
         </div>
@@ -824,7 +828,8 @@
           <h2 id="auth-dialog-title" data-i18n="authModalTitle">Kdo se právě učí nebo spravuje kvízy?</h2>
         </div>
         <form method="dialog" id="auth-close-form" hidden>
-          <button type="submit" value="close" class="icon-close-btn" id="auth-close-btn" aria-label="Zavřít přihlášení">✕</button>
+          <button type="submit" value="close" class="icon-close-btn" id="auth-close-btn"
+            aria-label="Zavřít přihlášení">✕</button>
         </form>
       </header>
 
@@ -842,52 +847,32 @@
             <input type="radio" name="accountRole" value="admin">
             <div>
               <strong data-i18n="adminAccountTitle">🛡️ Rodič (Admin)</strong>
-              <span class="hint" data-i18n="adminAccountSub">Plný přístup + Rodičovské studio pro tvorbu a úpravu kvízů</span>
+              <span class="hint" data-i18n="adminAccountSub">Plný přístup + Rodičovské studio pro tvorbu a úpravu
+                kvízů</span>
             </div>
           </label>
         </fieldset>
 
         <!-- Hidden username input for browser password manager autofill association -->
         <label for="login-username" class="visually-hidden">Uživatelské jméno</label>
-        <input
-          type="text"
-          id="login-username"
-          name="username"
-          value="honza@honza-study-space.app"
-          autocomplete="username"
-          spellcheck="false"
-          autocorrect="off"
-          autocapitalize="off"
-          class="visually-hidden"
-          tabindex="-1"
-        >
+        <input type="text" id="login-username" name="username" value="honza@honza-study-space.app"
+          autocomplete="username" spellcheck="false" autocorrect="off" autocapitalize="off" class="visually-hidden"
+          tabindex="-1">
 
         <div class="field">
           <label for="login-password" data-i18n="passwordLabel">Heslo</label>
-          <span id="login-password-hint" class="hint" data-i18n="loginPasswordHint">Zadejte heslo pro vybraný účet.</span>
+          <span id="login-password-hint" class="hint" data-i18n="loginPasswordHint">Zadejte heslo pro vybraný
+            účet.</span>
           <div class="password-input-row">
-            <input
-              type="password"
-              id="login-password"
-              name="password"
-              autocomplete="current-password"
-              required
-              minlength="6"
-              enterkeyhint="done"
-              aria-describedby="login-password-hint"
-              aria-errormessage="login-password-error"
-            >
-            <button
-              type="button"
-              class="secondary-btn sm-btn"
-              id="toggle-login-password-btn"
-              aria-pressed="false"
-              aria-describedby="toggle-pwd-warning"
-              data-i18n="showPasswordBtn"
-            >
+            <input type="password" id="login-password" name="password" autocomplete="current-password" required
+              minlength="6" enterkeyhint="done" aria-describedby="login-password-hint"
+              aria-errormessage="login-password-error">
+            <button type="button" class="secondary-btn sm-btn" id="toggle-login-password-btn" aria-pressed="false"
+              aria-describedby="toggle-pwd-warning" data-i18n="showPasswordBtn">
               Zobrazit
             </button>
-            <span id="toggle-pwd-warning" class="visually-hidden" data-i18n="showPasswordWarning">Upozornění: zobrazí heslo na obrazovce.</span>
+            <span id="toggle-pwd-warning" class="visually-hidden" data-i18n="showPasswordWarning">Upozornění: zobrazí
+              heslo na obrazovce.</span>
           </div>
           <div id="login-password-error" class="error-msg" data-i18n="passwordLengthError">
             <span aria-hidden="true">❌</span> Zadejte prosím platné heslo (alespoň 6 znaků).
@@ -897,8 +882,10 @@
         <div id="auth-login-feedback" class="quiz-feedback-box is-wrong" hidden></div>
 
         <footer class="dialog-footer">
-          <button type="button" class="secondary-btn" id="auth-signout-btn" hidden data-i18n="signOutBtn">Odhlásit se</button>
-          <button type="submit" class="primary-btn lg-btn" id="auth-submit-btn" data-i18n="signInSubmitBtn">Přihlásit se</button>
+          <button type="button" class="secondary-btn" id="auth-signout-btn" hidden data-i18n="signOutBtn">Odhlásit
+            se</button>
+          <button type="submit" class="primary-btn lg-btn" id="auth-submit-btn" data-i18n="signInSubmitBtn">Přihlásit
+            se</button>
         </footer>
       </form>
     </div>
@@ -909,7 +896,8 @@
     <div class="dialog-inner dialog-wide">
       <header class="dialog-header">
         <div>
-          <span class="subject-tag" id="exam-grade-dialog-badge" data-i18n="examGradeBadge">Hodnocení ze školy (Bakaláři)</span>
+          <span class="subject-tag" id="exam-grade-dialog-badge" data-i18n="examGradeBadge">Hodnocení ze školy
+            (Bakaláři)</span>
           <h2 id="exam-grade-dialog-title" data-i18n="examGradeModalTitle">Výsledek písemky</h2>
         </div>
         <form method="dialog">
@@ -946,8 +934,11 @@
         <div class="paste-grade-dropzone" id="paste-grade-dropzone" tabindex="0">
           <div class="paste-grade-dropzone-inner">
             <div>
-              <strong data-i18n="pasteGradeHeadline">📋 Vložte screenshot hodnocení z Bakalářů (ze schránky nebo souboru)</strong>
-              <p class="hint" data-i18n="pasteGradeHint">Udělejte screenshot „Detail hodnocení“ do schránky a klikněte na „Vložit ze schránky“ (nebo stiskněte Cmd+V / Ctrl+V). AI automaticky přečte známku, předmět, učitele i téma!</p>
+              <strong data-i18n="pasteGradeHeadline">📋 Vložte screenshot hodnocení z Bakalářů (ze schránky nebo
+                souboru)</strong>
+              <p class="hint" data-i18n="pasteGradeHint">Udělejte screenshot „Detail hodnocení“ do schránky a klikněte
+                na „Vložit ze schránky“ (nebo stiskněte Cmd+V / Ctrl+V). AI automaticky přečte známku, předmět, učitele
+                i téma!</p>
             </div>
             <div class="button-row">
               <button type="button" class="primary-btn sm-btn" id="grade-paste-clipboard-btn">
@@ -962,7 +953,8 @@
           <div id="grade-paste-preview-box" class="grade-paste-preview-box" hidden>
             <img id="grade-paste-preview-img" src="" alt="Náhled screenshotu hodnocení">
             <div class="grade-paste-preview-actions">
-              <button type="button" class="primary-btn sm-btn" id="grade-reanalyze-ai-btn">✨ Přečíst známku ze screenshotu (AI)</button>
+              <button type="button" class="primary-btn sm-btn" id="grade-reanalyze-ai-btn">✨ Přečíst známku ze
+                screenshotu (AI)</button>
               <button type="button" class="secondary-btn sm-btn" id="grade-clear-image-btn">🗑️ Odebrat obrázek</button>
             </div>
           </div>
@@ -977,21 +969,30 @@
         <fieldset class="grade-picker-fieldset">
           <legend data-i18n="gradeValueLegend">Známka (Hodnocení):</legend>
           <div class="grade-picker-grid" id="grade-picker-grid">
-            <label class="grade-choice-btn" data-grade-tone="1"><input type="radio" name="gradeVal" value="1" checked><span>1</span></label>
-            <label class="grade-choice-btn" data-grade-tone="1"><input type="radio" name="gradeVal" value="1-"><span>1-</span></label>
-            <label class="grade-choice-btn" data-grade-tone="2"><input type="radio" name="gradeVal" value="2"><span>2</span></label>
-            <label class="grade-choice-btn" data-grade-tone="2"><input type="radio" name="gradeVal" value="2-"><span>2-</span></label>
-            <label class="grade-choice-btn" data-grade-tone="3"><input type="radio" name="gradeVal" value="3"><span>3</span></label>
-            <label class="grade-choice-btn" data-grade-tone="3"><input type="radio" name="gradeVal" value="3-"><span>3-</span></label>
-            <label class="grade-choice-btn" data-grade-tone="4"><input type="radio" name="gradeVal" value="4"><span>4</span></label>
-            <label class="grade-choice-btn" data-grade-tone="5"><input type="radio" name="gradeVal" value="5"><span>5</span></label>
+            <label class="grade-choice-btn" data-grade-tone="1"><input type="radio" name="gradeVal" value="1"
+                checked><span>1</span></label>
+            <label class="grade-choice-btn" data-grade-tone="1"><input type="radio" name="gradeVal"
+                value="1-"><span>1-</span></label>
+            <label class="grade-choice-btn" data-grade-tone="2"><input type="radio" name="gradeVal"
+                value="2"><span>2</span></label>
+            <label class="grade-choice-btn" data-grade-tone="2"><input type="radio" name="gradeVal"
+                value="2-"><span>2-</span></label>
+            <label class="grade-choice-btn" data-grade-tone="3"><input type="radio" name="gradeVal"
+                value="3"><span>3</span></label>
+            <label class="grade-choice-btn" data-grade-tone="3"><input type="radio" name="gradeVal"
+                value="3-"><span>3-</span></label>
+            <label class="grade-choice-btn" data-grade-tone="4"><input type="radio" name="gradeVal"
+                value="4"><span>4</span></label>
+            <label class="grade-choice-btn" data-grade-tone="5"><input type="radio" name="gradeVal"
+                value="5"><span>5</span></label>
           </div>
         </fieldset>
 
         <div class="form-grid-2">
           <div class="field">
             <label for="grade-category-input" data-i18n="gradeCategoryLabel">Kategorie zadání</label>
-            <input type="text" id="grade-category-input" name="category" placeholder="Např. Písemná práce, Diktát, Test..." value="Písemná práce">
+            <input type="text" id="grade-category-input" name="category"
+              placeholder="Např. Písemná práce, Diktát, Test..." value="Písemná práce">
           </div>
           <div class="field">
             <label for="grade-weight-input" data-i18n="gradeWeightLabel">Váha známky</label>
@@ -1012,13 +1013,16 @@
 
         <div class="field">
           <label for="grade-note-input" data-i18n="gradeNoteLabel">Poznámka / Popis úkolu</label>
-          <input type="text" id="grade-note-input" name="note" placeholder="Např. 12 příkladů na převody jednotek délky">
+          <input type="text" id="grade-note-input" name="note"
+            placeholder="Např. 12 příkladů na převody jednotek délky">
         </div>
 
         <footer class="dialog-footer">
-          <button type="button" class="danger-btn" id="grade-delete-btn" hidden data-i18n="deleteGradeBtn">🗑️ Smazat známku</button>
+          <button type="button" class="danger-btn" id="grade-delete-btn" hidden data-i18n="deleteGradeBtn">🗑️ Smazat
+            známku</button>
           <button type="button" class="secondary-btn" id="grade-cancel-btn" data-i18n="cancelBtn">Zrušit</button>
-          <button type="submit" class="primary-btn" id="grade-save-btn" data-i18n="saveGradeBtn">💾 Uložit známku</button>
+          <button type="submit" class="primary-btn" id="grade-save-btn" data-i18n="saveGradeBtn">💾 Uložit
+            známku</button>
         </footer>
       </form>
     </div>
@@ -1026,5 +1030,5 @@
 
   <script type="module" src="/app.js?v=32"></script>
 </body>
-</html>
 
+</html>

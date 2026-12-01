@@ -812,7 +812,7 @@ async function startFirestoreListeners() {
       state.firebaseConnected = true;
       updateSyncBadge();
       if (snapshot.empty && state.topics.length > 0 && state.userRole === 'admin') {
-        pushAllLocalDataToCloud().catch(() => {});
+        pushAllLocalDataToCloud().catch(() => { });
         return;
       }
       const deprecatedSet = new Set(DEPRECATED_DEMO_TOPIC_IDS || []);
@@ -822,7 +822,7 @@ async function startFirestoreListeners() {
       snapshot.forEach((docSnap) => {
         if (deprecatedSet.has(docSnap.id)) {
           if (state.userRole === 'admin') {
-            deleteTopicEverywhere(docSnap.id).catch(() => {});
+            deleteTopicEverywhere(docSnap.id).catch(() => { });
           }
           return;
         }
@@ -838,7 +838,7 @@ async function startFirestoreListeners() {
               ...(mergedExamResult ? { examResult: mergedExamResult } : {})
             });
           } else if (state.userRole === 'admin') {
-            saveTopicEverywhere(existing).catch(() => {});
+            saveTopicEverywhere(existing).catch(() => { });
           }
         }
       });
@@ -846,7 +846,7 @@ async function startFirestoreListeners() {
       if (state.userRole === 'admin') {
         for (const starter of STARTER_TOPICS) {
           if (!remoteIds.has(starter.id)) {
-            saveTopicEverywhere(starter).catch(() => {});
+            saveTopicEverywhere(starter).catch(() => { });
           }
         }
       }
@@ -2018,8 +2018,8 @@ function selectQuizQuestionsForAttempt(topic) {
     pool.length >= 16
       ? Math.max(10, Math.min(15, Math.round(pool.length * 0.6)))
       : pool.length >= 8
-      ? Math.max(6, Math.round(pool.length * 0.7))
-      : pool.length;
+        ? Math.max(6, Math.round(pool.length * 0.7))
+        : pool.length;
 
   // Gather prompts from the previous quiz on this topic (either in-memory or last saved attempt)
   if (!state.lastQuizPromptsByTopic) state.lastQuizPromptsByTopic = {};
@@ -2124,7 +2124,7 @@ function renderCurrentQuizQuestion() {
   // Update progress bar & dynamic CSS custom property --brand-hue
   const progressLabel = document.getElementById('quiz-progress-label');
   const progressBar = document.getElementById('quiz-progress-bar');
-  progressLabel.textContent = `${ state.lang === 'cs' ? 'Otázka' : 'Question' } ${idxNum} / ${total}`;
+  progressLabel.textContent = `${state.lang === 'cs' ? 'Otázka' : 'Question'} ${idxNum} / ${total}`;
   progressBar.max = total;
   progressBar.value = idxNum;
   const pctDone = Math.round((idxNum / total) * 100);
@@ -2844,8 +2844,8 @@ async function generateTopicFromUploadedPhotos(mode = 'replace') {
       elapsedSec < 3
         ? 'Čtu zadání z fotky...'
         : elapsedSec < 7
-        ? 'Připravuji výpisky a kartičky...'
-        : 'Sestavuji kvízové otázky...';
+          ? 'Připravuji výpisky a kartičky...'
+          : 'Sestavuji kvízové otázky...';
     setStatus(
       state.lang === 'cs'
         ? `⏳ (${elapsedSec} s) ${stage}`
@@ -3077,15 +3077,15 @@ function openTopicEditorModal(topicToEdit = null) {
   const initialQuestions = Array.isArray(topicToEdit?.questions) && topicToEdit.questions.length
     ? topicToEdit.questions
     : [
-        {
-          id: 'q-1',
-          type: 'multiple-choice',
-          prompt: '',
-          options: ['', '', '', ''],
-          correctAnswer: '',
-          explanation: ''
-        }
-      ];
+      {
+        id: 'q-1',
+        type: 'multiple-choice',
+        prompt: '',
+        options: ['', '', '', ''],
+        correctAnswer: '',
+        explanation: ''
+      }
+    ];
 
   for (const q of initialQuestions) {
     appendQuestionBuilderCard(q);
@@ -3115,8 +3115,8 @@ function appendQuestionBuilderCard(qData = {}) {
     type === 'multiple-choice'
       ? t('typeMcBadge')
       : type === 'true-false'
-      ? t('typeTfBadge')
-      : t('typeInputBadge');
+        ? t('typeTfBadge')
+        : t('typeInputBadge');
 
   const removeBtn = document.createElement('button');
   removeBtn.type = 'button';
@@ -3177,8 +3177,8 @@ function appendQuestionBuilderCard(qData = {}) {
         ? 'Správná odpověď (Pravda nebo Lež)'
         : 'Correct Answer (True or False)'
       : isCs
-      ? 'Správná odpověď (Povinné)'
-      : 'Correct Answer (Required)';
+        ? 'Správná odpověď (Povinné)'
+        : 'Correct Answer (Required)';
   const ansInput = document.createElement('input');
   ansInput.type = 'text';
   ansInput.id = `${uid}-ans`;
@@ -3788,10 +3788,8 @@ Return ONLY valid JSON with this structure:
   }
 
   setStatus(
-    `✅ Všechna pole vyplněna ze screenshotu: známka ${gClean}${
-      extracted.teacher ? `, učitel ${extracted.teacher}` : ''
-    }${
-      matchedTopic ? `, téma „${stripSubjectPrefixFromTitle(matchedTopic.title, matchedTopic.subject)}“` : ''
+    `✅ Všechna pole vyplněna ze screenshotu: známka ${gClean}${extracted.teacher ? `, učitel ${extracted.teacher}` : ''
+    }${matchedTopic ? `, téma „${stripSubjectPrefixFromTitle(matchedTopic.title, matchedTopic.subject)}“` : ''
     }. Klikněte na „Uložit známku“!`
   );
 }
@@ -4056,7 +4054,7 @@ function initEvents() {
     try {
       if ('serviceWorker' in navigator) {
         const regs = await navigator.serviceWorker.getRegistrations();
-        await Promise.all(regs.map((r) => r.unregister().catch(() => {})));
+        await Promise.all(regs.map((r) => r.unregister().catch(() => { })));
       }
       if ('caches' in window) {
         const keys = await caches.keys();
@@ -4273,8 +4271,8 @@ function initEvents() {
       const list = Array.isArray(parsed)
         ? parsed
         : Array.isArray(parsed?.topics)
-        ? parsed.topics
-        : [parsed];
+          ? parsed.topics
+          : [parsed];
       for (const item of list) {
         if (item && item.title && Array.isArray(item.questions)) {
           item.id = item.id || `import-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
@@ -4464,7 +4462,7 @@ function initEvents() {
   const handleSignOut = async () => {
     if (state.auth) {
       const { signOut } = await import('firebase/auth');
-      await signOut(state.auth).catch(() => {});
+      await signOut(state.auth).catch(() => { });
     }
     state.userRole = null;
     localStorage.removeItem(STORAGE_KEYS.AUTH_ROLE);
@@ -4479,7 +4477,7 @@ function initEvents() {
 // Register Service Worker for Android / iOS PWA
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch(() => {});
+    navigator.serviceWorker.register('/sw.js').catch(() => { });
   });
 }
 
